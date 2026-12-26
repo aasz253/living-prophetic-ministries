@@ -1,0 +1,188 @@
+import type { Branch } from "@/types";
+
+const img = (id: string) =>
+  `https://images.unsplash.com/${id}?q=80&w=1600&auto=format&fit=crop`;
+
+/**
+ * INITIAL RESEARCH RECORDS — not a verified official branch register.
+ * Do not claim exactly six official branches. Add new branches here;
+ * a dedicated page is generated automatically from `slug`.
+ */
+export const BRANCHES: Branch[] = [
+  {
+    slug: "nakome",
+    name: "Nakome Mission Church",
+    shortName: "Nakome",
+    designation: "Main Headquarters — The Living Prophetic Ministries Centre",
+    type: "Headquarters",
+    isHeadquarters: true,
+    location: "Mwibale, East Sang'alo Ward, Kanduyi Constituency, Bungoma County",
+    ward: "East Sang'alo",
+    county: "Bungoma County",
+    constituency: "Kanduyi Constituency",
+    mapQuery: "Nakome Mission Church, Mwibale, East Sang'alo, Bungoma County, Kenya",
+    directionsQuery: "Nakome Mission Church, Mwibale, Bungoma County, Kenya",
+    pastorName: null,
+    pastorSlug: "nakome-pastor",
+    pastorTitle: "Branch Pastor — to be confirmed",
+    introduction:
+      "The main headquarters of The Living Prophetic Ministries, at Mwibale in East Sang'alo Ward.",
+    description:
+      "Nakome Mission Church is the central home of The Living Prophetic Ministries — The Living Prophetic Ministries Centre. From here the ministry coordinates worship, prayer, teaching, evangelism and fellowship across its churches. This page will grow with the branch's confirmed history, leadership, service schedule and photographs once supplied by LPM leadership.",
+    activities: ["Worship services", "Prayer and intercession", "Biblical teaching", "Evangelism and missions", "Fellowship gatherings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1438232992991-995b7058bbb3"),
+    imageAlt: "Sunlit church interior with rows of pews — illustrative photograph awaiting official Nakome image",
+    verification: "verified",
+    verificationNote: "Headquarters designation and location from initial ministry research. Exact church pin, service times and pastor details await official confirmation.",
+    featured: true,
+  },
+  {
+    slug: "kandai",
+    name: "Kandai Church",
+    shortName: "Kandai",
+    designation: "Local Church — Khalaba Ward",
+    type: "Church",
+    location: "Khalaba Ward, Bungoma County",
+    ward: "Khalaba",
+    county: "Bungoma County",
+    mapQuery: "Khalaba Ward, Bungoma County, Kenya",
+    directionsQuery: "Kandai Church, Khalaba Ward, Bungoma County, Kenya",
+    pastorName: null,
+    pastorSlug: "kandai-pastor",
+    pastorTitle: "Branch Pastor — to be confirmed",
+    introduction: "An LPM congregation in Khalaba Ward, Bungoma County.",
+    description:
+      "Kandai Church is one of the local congregations in the Living Prophetic Ministries family, located in Khalaba Ward. Its pastor, leadership team, service schedule and photographs will be published here once confirmed by ministry leadership.",
+    activities: ["Worship services", "Prayer meetings", "Bible study", "Fellowship gatherings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1507692049790-de58290a4334"),
+    imageAlt: "Congregation worshipping with raised hands — illustrative photograph awaiting official Kandai image",
+    verification: "initial-research",
+    verificationNote: "Recorded in initial research. Exact location pin awaiting official confirmation — map shows the general ward area only.",
+    featured: true,
+  },
+  {
+    slug: "kajomba",
+    name: "Kajomba Church",
+    shortName: "Kajomba",
+    designation: "Local Church — Wacheka",
+    type: "Church",
+    location: "Wacheka, Bungoma County",
+    ward: "Wacheka",
+    county: "Bungoma County",
+    mapQuery: "Wacheka, Bungoma County, Kenya",
+    directionsQuery: "Kajomba Church, Wacheka, Bungoma County, Kenya",
+    pastorName: null,
+    pastorSlug: "kajomba-pastor",
+    pastorTitle: "Branch Pastor — to be confirmed",
+    introduction: "An LPM congregation at Wacheka.",
+    description:
+      "Kajomba Church forms part of the LPM church family at Wacheka. Branch history, pastor and leadership details, service times and photographs are awaiting official confirmation and will be added here.",
+    activities: ["Worship services", "Prayer meetings", "Fellowship gatherings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1490730141103-6cac27aaab94"),
+    imageAlt: "Hands raised in worship at sunrise — illustrative photograph awaiting official Kajomba image",
+    verification: "initial-research",
+    verificationNote: "Recorded in initial research. Exact location pin awaiting official confirmation — map shows the general area only.",
+    featured: true,
+  },
+  {
+    slug: "khabondi",
+    name: "Khabondi Church",
+    shortName: "Khabondi",
+    designation: "Local Church",
+    type: "Church",
+    location: "Exact location pending confirmation",
+    ward: "Awaiting confirmation",
+    county: "Bungoma County (to be confirmed)",
+    mapQuery: null,
+    directionsQuery: "Khabondi Church, Bungoma County, Kenya",
+    pastorName: null,
+    pastorSlug: "khabondi-pastor",
+    pastorTitle: "Branch Pastor — to be confirmed",
+    introduction: "An LPM congregation in the ministry's branch network.",
+    description:
+      "Khabondi Church is recorded in the initial ministry research. Its exact location, pastor, leadership team and photographs are awaiting official confirmation. Once confirmed, this page will carry its map, directions, activities and gallery.",
+    activities: ["Worship services", "Prayer meetings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1511632765486-a01980e01a18"),
+    imageAlt: "Community holding hands together — illustrative photograph awaiting official Khabondi image",
+    verification: "awaiting-confirmation",
+    verificationNote: "Exact location awaiting official confirmation. No map marker is shown until the location is verified.",
+    featured: true,
+  },
+  {
+    slug: "mahanga",
+    name: "Mahanga Church",
+    shortName: "Mahanga",
+    designation: "Local Church",
+    type: "Church",
+    location: "Exact location pending confirmation",
+    ward: "Awaiting confirmation",
+    county: "Bungoma County (to be confirmed)",
+    mapQuery: null,
+    directionsQuery: "Mahanga Church, Bungoma County, Kenya",
+    pastorName: null,
+    pastorSlug: "mahanga-pastor",
+    pastorTitle: "Branch Pastor — to be confirmed",
+    introduction: "An LPM congregation in the ministry's branch network.",
+    description:
+      "Mahanga Church is recorded in the initial ministry research. Its exact location, pastor, leadership team and photographs are awaiting official confirmation. Once confirmed, this page will carry its map, directions, activities and gallery.",
+    activities: ["Worship services", "Prayer meetings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1529156069898-49953e39b3ac"),
+    imageAlt: "Church members smiling together — illustrative photograph awaiting official Mahanga image",
+    verification: "awaiting-confirmation",
+    verificationNote: "Exact location awaiting official confirmation. No map marker is shown until the location is verified.",
+    featured: true,
+  },
+  {
+    slug: "nairobi-kangemi",
+    name: "Nairobi / Kangemi Fellowship",
+    shortName: "Nairobi–Kangemi",
+    designation: "Reported Fellowship — Nairobi",
+    type: "Fellowship",
+    location: "Kangemi, Nairobi (as reported)",
+    ward: "Kangemi",
+    county: "Nairobi County",
+    mapQuery: "Kangemi, Nairobi, Kenya",
+    directionsQuery: "Kangemi, Nairobi, Kenya",
+    pastorName: null,
+    pastorSlug: "nairobi-kangemi-pastor",
+    pastorTitle: "Fellowship Coordinator — to be confirmed",
+    introduction: "A reported LPM fellowship in Kangemi, Nairobi.",
+    description:
+      "The Nairobi/Kangemi fellowship is reported beyond Bungoma. Its formal branch status, exact meeting place, leadership and schedule require confirmation from ministry leadership before they are published as official. Until then it is listed here, clearly marked as a reported fellowship.",
+    activities: ["Fellowship gatherings"],
+    serviceTimes: null,
+    phone: null,
+    email: null,
+    image: img("photo-1523240795612-9a054b0db644"),
+    imageAlt: "Group of people together outdoors — illustrative photograph awaiting official fellowship image",
+    verification: "reported-fellowship",
+    verificationNote: "Reported fellowship. Formal branch status awaits confirmation. Map shows the general Kangemi area only.",
+    featured: false,
+  },
+];
+
+export const getBranch = (slug: string) => BRANCHES.find((b) => b.slug === slug);
+export const HEADQUARTERS = BRANCHES[0];
+export const directionsUrl = (destinationQuery: string, originQuery?: string) => {
+  const origin = originQuery ?? "Nakome Mission Church, Mwibale, East Sang'alo Ward, Kanduyi Constituency, Bungoma County, Kenya";
+  return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(destinationQuery)}`;
+};
+export const mapsSearchUrl = (query: string) =>
+  `https://www.google.com/maps/search/${encodeURIComponent(query)}`;
+export const mapEmbedUrl = (query: string) =>
+  `https://www.google.com/maps?q=${encodeURIComponent(query)}&output=embed`;

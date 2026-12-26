@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #082B67;
+  --color-navy-deep: #061F4A;
+  --color-navy-light: #0D3B85;
+  --color-royal: #075DB5;
+  --color-royal-dark: #054A91;
+  --color-sky: #48A9DE;
+  --color-sky-light: #EAF5FC;
+  --color-gold: #F5C52D;
+  --color-gold-dark: #D9A400;
+  --color-gold-light: #FFF4CC;
+  --color-lpm-green: #278343;
+  --color-lpm-red: #C62828;
+  --color-cream: #FBF8F1;
+  --font-sans: var(--font-inter), ui-sans-system, system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --shadow-card: 0 10px 36px rgba(8, 43, 103, 0.10);
+  --shadow-lift: 0 22px 50px rgba(8, 43, 103, 0.18);
+}
+
+html { scroll-behavior: smooth; }
+body { background:#fff; color:#13233f; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x:hidden; }
+::selection { background:#F5C52D; color:#082B67; }
+
+/* thin elegant scrollbar */
+::-webkit-scrollbar { width:10px; }
+::-webkit-scrollbar-track { background:#EEF3F9; }
+::-webkit-scrollbar-thumb { background:#075DB5; border-radius:8px; border:2px solid #EEF3F9; }
+
+.font-display { font-family: var(--font-display); }
+
+.gold-rule { height:3px; width:64px; background:linear-gradient(90deg,#F5C52D,#D9A400); border-radius:99px; }
+.gold-rule-center { margin-inline:auto; }
+
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; font-weight:600; border-radius:.75rem; padding:.8rem 1.4rem; font-size:.925rem; line-height:1; transition:all .25s ease; cursor:pointer; white-space:nowrap; }
+.btn-gold { background:#F5C52D; color:#082B67; box-shadow:0 8px 22px rgba(245,197,45,.35); }
+.btn-gold:hover { background:#FFD94D; transform:translateY(-2px); }
+.btn-royal { background:#075DB5; color:#fff; box-shadow:0 8px 22px rgba(7,93,181,.30); }
+.btn-royal:hover { background:#054A91; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:#082B67; border:2px solid #082B67; }
+.btn-outline:hover { background:#082B67; color:#fff; }
+.btn-outline-white { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.85); }
+.btn-outline-white:hover { background:#fff; color:#082B67; }
+.btn-white { background:#fff; color:#082B67; }
+.btn-white:hover { transform:translateY(-2px); box-shadow:0 12px 28px rgba(0,0,0,.25); }
+
+.card { background:#fff; border:1px solid #E3EBF4; border-radius:1.25rem; box-shadow:0 10px 36px rgba(8,43,103,.08); }
+.card-hover { transition:all .35s cubic-bezier(.22,1,.36,1); }
+.card-hover:hover { transform:translateY(-6px); box-shadow:0 22px 50px rgba(8,43,103,.16); border-color:#CBDFF2; }
+
+.field { width:100%; border:1.5px solid #D6E2EF; border-radius:.75rem; padding:.8rem 1rem; font-size:.95rem; background:#fff; color:#13233f; outline:none; transition:border-color .2s, box-shadow .2s; }
+.field:focus { border-color:#075DB5; box-shadow:0 0 0 4px rgba(72,169,222,.22); }
+.label { display:block; font-size:.83rem; font-weight:600; color:#082B67; margin-bottom:.4rem; }
+
+.pending-badge { display:inline-flex; align-items:center; gap:.35rem; font-size:.68rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:.3rem .6rem; border-radius:99px; background:#FFF4CC; color:#7A5A00; border:1px solid #F5C52D; }
+.verified-badge { display:inline-flex; align-items:center; gap:.35rem; font-size:.68rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:.3rem .6rem; border-radius:99px; background:#E6F4EB; color:#166534; border:1px solid #86C79B; }
+
+.pattern-dots { background-image:radial-gradient(rgba(255,255,255,.14) 1px, transparent 1px); background-size:22px 22px; }
+.pattern-dots-dark { background-image:radial-gradient(rgba(8,43,103,.10) 1px, transparent 1px); background-size:22px 22px; }
+
+.divider-motto { display:flex; align-items:center; gap:1rem; }
+.divider-motto::before,.divider-motto::after { content:""; height:1px; flex:1; background:linear-gradient(90deg,transparent,#F5C52D,transparent); }
+
+@keyframes floatSlow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+.animate-float { animation:floatSlow 6s ease-in-out infinite; }
+@keyframes shimmer { 0%{background-position:-400px 0} 100%{background-position:400px 0} }
+
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+}
